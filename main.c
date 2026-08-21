@@ -11,3 +11,6 @@ zmena na branche
 branch of branch zmena 1
 branch of branch zmena 2
 
+
+mam stazeno s Githubu a ted delam zmenu a zkusim push
+
