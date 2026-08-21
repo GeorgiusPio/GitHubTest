@@ -14,3 +14,6 @@ branch of branch zmena 2
 
 mam stazeno s Githubu a ted delam zmenu a zkusim push
 
+
+ted delam zmenu na prvnim repozitari
+
