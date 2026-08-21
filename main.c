@@ -16,4 +16,4 @@ mam stazeno s Githubu a ted delam zmenu a zkusim push
 
 
 ted delam zmenu na prvnim repozitari
-
+ted delam znemu na branci feature 1
