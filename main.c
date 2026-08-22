@@ -25,6 +25,6 @@ tak ten uz fakt delam zmenu na feature1 (prvni omylem probehla na mainu)
 
 //pokus s rebase
 1) tady delam nejakou modifikace a poslu to na Github
-
 A)tedka na druhem lokalnim adresari udelam jakousi zmenu a poslu jina na github main
+2) vytvorena je branch a delam na ni nejako zmenu a poslu na github
 
