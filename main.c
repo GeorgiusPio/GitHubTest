@@ -21,3 +21,7 @@ ted delam zmenu na prvnim repozitari
 ted delam znemu na branci feature 1
 tak ten uz fakt delam zmenu na feature1 (prvni omylem probehla na mainu)
 
+
+
+//pokus s rebase
+1) tady delam nejakou modifikace a poslu to na Github
